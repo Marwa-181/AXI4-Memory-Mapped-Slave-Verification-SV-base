@@ -1,0 +1,492 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /AXI_Coverage_pkg
+=== Design Unit: work.AXI_Coverage_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          9        na        na        na
+            Covergroup Bins         48        48         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /AXI_Coverage_pkg/AXI_Coverage/axi_cg           100.00%        100          -    Covered              
+    covered/total bins:                                    48         48          -                      
+    missing/total bins:                                     0         48          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_operation                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin WRITE_OP                                      985          1          -    Covered              
+        bin READ_OP                                      1015          1          -    Covered              
+    Coverpoint cp_addr_type                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin VALID_ADDR                                   1001          1          -    Covered              
+        bin OUT_OF_RANGE_ADDR                             478          1          -    Covered              
+        bin CROSS_4KB_ADDR                                521          1          -    Covered              
+    Coverpoint cp_awlen                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_beat                                   221          1          -    Covered              
+        bin short_burst                                   504          1          -    Covered              
+        bin med_burst                                      16          1          -    Covered              
+        bin long_burst                                     25          1          -    Covered              
+    Coverpoint cp_arlen                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_beat                                   250          1          -    Covered              
+        bin short_burst                                   267          1          -    Covered              
+        bin med_burst                                     261          1          -    Covered              
+        bin long_burst                                    237          1          -    Covered              
+    Coverpoint cp_bresp                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin OKAY                                          492          1          -    Covered              
+        bin SLVERR                                        493          1          -    Covered              
+    Cross cross_op_addr                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ_OP,CROSS_4KB_ADDR>                  258          1          -    Covered              
+            bin <WRITE_OP,CROSS_4KB_ADDR>                 263          1          -    Covered              
+            bin <READ_OP,OUT_OF_RANGE_ADDR>               248          1          -    Covered              
+            bin <WRITE_OP,OUT_OF_RANGE_ADDR>              230          1          -    Covered              
+            bin <READ_OP,VALID_ADDR>                      509          1          -    Covered              
+            bin <WRITE_OP,VALID_ADDR>                     492          1          -    Covered              
+    Cross cross_awlen_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <WRITE_OP,long_burst,CROSS_4KB_ADDR> 
+                                                           11          1          -    Covered              
+            bin <WRITE_OP,short_burst,CROSS_4KB_ADDR> 
+                                                          134          1          -    Covered              
+            bin <WRITE_OP,med_burst,CROSS_4KB_ADDR> 
+                                                            1          1          -    Covered              
+            bin <WRITE_OP,single_beat,CROSS_4KB_ADDR> 
+                                                           60          1          -    Covered              
+            bin <WRITE_OP,long_burst,OUT_OF_RANGE_ADDR> 
+                                                            5          1          -    Covered              
+            bin <WRITE_OP,short_burst,OUT_OF_RANGE_ADDR> 
+                                                          129          1          -    Covered              
+            bin <WRITE_OP,med_burst,OUT_OF_RANGE_ADDR> 
+                                                            3          1          -    Covered              
+            bin <WRITE_OP,single_beat,OUT_OF_RANGE_ADDR> 
+                                                           48          1          -    Covered              
+            bin <WRITE_OP,long_burst,VALID_ADDR>            9          1          -    Covered              
+            bin <WRITE_OP,short_burst,VALID_ADDR>         241          1          -    Covered              
+            bin <WRITE_OP,med_burst,VALID_ADDR>            12          1          -    Covered              
+            bin <WRITE_OP,single_beat,VALID_ADDR>         113          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_reads                         0                     -    ZERO                 
+    Cross cross_arlen_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ_OP,long_burst,CROSS_4KB_ADDR> 
+                                                           62          1          -    Covered              
+            bin <READ_OP,short_burst,CROSS_4KB_ADDR> 
+                                                           61          1          -    Covered              
+            bin <READ_OP,med_burst,CROSS_4KB_ADDR>         65          1          -    Covered              
+            bin <READ_OP,single_beat,CROSS_4KB_ADDR> 
+                                                           70          1          -    Covered              
+            bin <READ_OP,long_burst,OUT_OF_RANGE_ADDR> 
+                                                           59          1          -    Covered              
+            bin <READ_OP,short_burst,OUT_OF_RANGE_ADDR> 
+                                                           64          1          -    Covered              
+            bin <READ_OP,med_burst,OUT_OF_RANGE_ADDR> 
+                                                           62          1          -    Covered              
+            bin <READ_OP,single_beat,OUT_OF_RANGE_ADDR> 
+                                                           63          1          -    Covered              
+            bin <READ_OP,long_burst,VALID_ADDR>           116          1          -    Covered              
+            bin <READ_OP,short_burst,VALID_ADDR>          142          1          -    Covered              
+            bin <READ_OP,med_burst,VALID_ADDR>            134          1          -    Covered              
+            bin <READ_OP,single_beat,VALID_ADDR>          117          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_writes                        0                     -    ZERO                 
+    Cross cross_bresp_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <WRITE_OP,SLVERR,CROSS_4KB_ADDR>          263          1          -    Covered              
+            bin <WRITE_OP,SLVERR,OUT_OF_RANGE_ADDR> 
+                                                          230          1          -    Covered              
+            bin <WRITE_OP,OKAY,VALID_ADDR>                492          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin invalid_with_okay                    0                     -    ZERO                 
+            ignore_bin valid_with_slverr                    0                     -    ZERO                 
+            ignore_bin ignore_reads                         0                     -    ZERO                 
+ Covergroup instance \/AXI_Coverage_pkg::AXI_Coverage::axi_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    48         48          -                      
+    missing/total bins:                                     0         48          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_operation                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin WRITE_OP                                      985          1          -    Covered              
+        bin READ_OP                                      1015          1          -    Covered              
+    Coverpoint cp_addr_type                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin VALID_ADDR                                   1001          1          -    Covered              
+        bin OUT_OF_RANGE_ADDR                             478          1          -    Covered              
+        bin CROSS_4KB_ADDR                                521          1          -    Covered              
+    Coverpoint cp_awlen                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_beat                                   221          1          -    Covered              
+        bin short_burst                                   504          1          -    Covered              
+        bin med_burst                                      16          1          -    Covered              
+        bin long_burst                                     25          1          -    Covered              
+    Coverpoint cp_arlen                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_beat                                   250          1          -    Covered              
+        bin short_burst                                   267          1          -    Covered              
+        bin med_burst                                     261          1          -    Covered              
+        bin long_burst                                    237          1          -    Covered              
+    Coverpoint cp_bresp                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin OKAY                                          492          1          -    Covered              
+        bin SLVERR                                        493          1          -    Covered              
+    Cross cross_op_addr                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ_OP,CROSS_4KB_ADDR>                  258          1          -    Covered              
+            bin <WRITE_OP,CROSS_4KB_ADDR>                 263          1          -    Covered              
+            bin <READ_OP,OUT_OF_RANGE_ADDR>               248          1          -    Covered              
+            bin <WRITE_OP,OUT_OF_RANGE_ADDR>              230          1          -    Covered              
+            bin <READ_OP,VALID_ADDR>                      509          1          -    Covered              
+            bin <WRITE_OP,VALID_ADDR>                     492          1          -    Covered              
+    Cross cross_awlen_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <WRITE_OP,long_burst,CROSS_4KB_ADDR> 
+                                                           11          1          -    Covered              
+            bin <WRITE_OP,short_burst,CROSS_4KB_ADDR> 
+                                                          134          1          -    Covered              
+            bin <WRITE_OP,med_burst,CROSS_4KB_ADDR> 
+                                                            1          1          -    Covered              
+            bin <WRITE_OP,single_beat,CROSS_4KB_ADDR> 
+                                                           60          1          -    Covered              
+            bin <WRITE_OP,long_burst,OUT_OF_RANGE_ADDR> 
+                                                            5          1          -    Covered              
+            bin <WRITE_OP,short_burst,OUT_OF_RANGE_ADDR> 
+                                                          129          1          -    Covered              
+            bin <WRITE_OP,med_burst,OUT_OF_RANGE_ADDR> 
+                                                            3          1          -    Covered              
+            bin <WRITE_OP,single_beat,OUT_OF_RANGE_ADDR> 
+                                                           48          1          -    Covered              
+            bin <WRITE_OP,long_burst,VALID_ADDR>            9          1          -    Covered              
+            bin <WRITE_OP,short_burst,VALID_ADDR>         241          1          -    Covered              
+            bin <WRITE_OP,med_burst,VALID_ADDR>            12          1          -    Covered              
+            bin <WRITE_OP,single_beat,VALID_ADDR>         113          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_reads                         0                     -    ZERO                 
+    Cross cross_arlen_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ_OP,long_burst,CROSS_4KB_ADDR> 
+                                                           62          1          -    Covered              
+            bin <READ_OP,short_burst,CROSS_4KB_ADDR> 
+                                                           61          1          -    Covered              
+            bin <READ_OP,med_burst,CROSS_4KB_ADDR>         65          1          -    Covered              
+            bin <READ_OP,single_beat,CROSS_4KB_ADDR> 
+                                                           70          1          -    Covered              
+            bin <READ_OP,long_burst,OUT_OF_RANGE_ADDR> 
+                                                           59          1          -    Covered              
+            bin <READ_OP,short_burst,OUT_OF_RANGE_ADDR> 
+                                                           64          1          -    Covered              
+            bin <READ_OP,med_burst,OUT_OF_RANGE_ADDR> 
+                                                           62          1          -    Covered              
+            bin <READ_OP,single_beat,OUT_OF_RANGE_ADDR> 
+                                                           63          1          -    Covered              
+            bin <READ_OP,long_burst,VALID_ADDR>           116          1          -    Covered              
+            bin <READ_OP,short_burst,VALID_ADDR>          142          1          -    Covered              
+            bin <READ_OP,med_burst,VALID_ADDR>            134          1          -    Covered              
+            bin <READ_OP,single_beat,VALID_ADDR>          117          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_writes                        0                     -    ZERO                 
+    Cross cross_bresp_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <WRITE_OP,SLVERR,CROSS_4KB_ADDR>          263          1          -    Covered              
+            bin <WRITE_OP,SLVERR,OUT_OF_RANGE_ADDR> 
+                                                          230          1          -    Covered              
+            bin <WRITE_OP,OKAY,VALID_ADDR>                492          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin invalid_with_okay                    0                     -    ZERO                 
+            ignore_bin valid_with_slverr                    0                     -    ZERO                 
+            ignore_bin ignore_reads                         0                     -    ZERO                 
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /AXI_Coverage_pkg/AXI_Coverage/axi_cg           100.00%        100          -    Covered              
+    covered/total bins:                                    48         48          -                      
+    missing/total bins:                                     0         48          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_operation                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin WRITE_OP                                      985          1          -    Covered              
+        bin READ_OP                                      1015          1          -    Covered              
+    Coverpoint cp_addr_type                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin VALID_ADDR                                   1001          1          -    Covered              
+        bin OUT_OF_RANGE_ADDR                             478          1          -    Covered              
+        bin CROSS_4KB_ADDR                                521          1          -    Covered              
+    Coverpoint cp_awlen                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_beat                                   221          1          -    Covered              
+        bin short_burst                                   504          1          -    Covered              
+        bin med_burst                                      16          1          -    Covered              
+        bin long_burst                                     25          1          -    Covered              
+    Coverpoint cp_arlen                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_beat                                   250          1          -    Covered              
+        bin short_burst                                   267          1          -    Covered              
+        bin med_burst                                     261          1          -    Covered              
+        bin long_burst                                    237          1          -    Covered              
+    Coverpoint cp_bresp                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin OKAY                                          492          1          -    Covered              
+        bin SLVERR                                        493          1          -    Covered              
+    Cross cross_op_addr                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ_OP,CROSS_4KB_ADDR>                  258          1          -    Covered              
+            bin <WRITE_OP,CROSS_4KB_ADDR>                 263          1          -    Covered              
+            bin <READ_OP,OUT_OF_RANGE_ADDR>               248          1          -    Covered              
+            bin <WRITE_OP,OUT_OF_RANGE_ADDR>              230          1          -    Covered              
+            bin <READ_OP,VALID_ADDR>                      509          1          -    Covered              
+            bin <WRITE_OP,VALID_ADDR>                     492          1          -    Covered              
+    Cross cross_awlen_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <WRITE_OP,long_burst,CROSS_4KB_ADDR> 
+                                                           11          1          -    Covered              
+            bin <WRITE_OP,short_burst,CROSS_4KB_ADDR> 
+                                                          134          1          -    Covered              
+            bin <WRITE_OP,med_burst,CROSS_4KB_ADDR> 
+                                                            1          1          -    Covered              
+            bin <WRITE_OP,single_beat,CROSS_4KB_ADDR> 
+                                                           60          1          -    Covered              
+            bin <WRITE_OP,long_burst,OUT_OF_RANGE_ADDR> 
+                                                            5          1          -    Covered              
+            bin <WRITE_OP,short_burst,OUT_OF_RANGE_ADDR> 
+                                                          129          1          -    Covered              
+            bin <WRITE_OP,med_burst,OUT_OF_RANGE_ADDR> 
+                                                            3          1          -    Covered              
+            bin <WRITE_OP,single_beat,OUT_OF_RANGE_ADDR> 
+                                                           48          1          -    Covered              
+            bin <WRITE_OP,long_burst,VALID_ADDR>            9          1          -    Covered              
+            bin <WRITE_OP,short_burst,VALID_ADDR>         241          1          -    Covered              
+            bin <WRITE_OP,med_burst,VALID_ADDR>            12          1          -    Covered              
+            bin <WRITE_OP,single_beat,VALID_ADDR>         113          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_reads                         0                     -    ZERO                 
+    Cross cross_arlen_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ_OP,long_burst,CROSS_4KB_ADDR> 
+                                                           62          1          -    Covered              
+            bin <READ_OP,short_burst,CROSS_4KB_ADDR> 
+                                                           61          1          -    Covered              
+            bin <READ_OP,med_burst,CROSS_4KB_ADDR>         65          1          -    Covered              
+            bin <READ_OP,single_beat,CROSS_4KB_ADDR> 
+                                                           70          1          -    Covered              
+            bin <READ_OP,long_burst,OUT_OF_RANGE_ADDR> 
+                                                           59          1          -    Covered              
+            bin <READ_OP,short_burst,OUT_OF_RANGE_ADDR> 
+                                                           64          1          -    Covered              
+            bin <READ_OP,med_burst,OUT_OF_RANGE_ADDR> 
+                                                           62          1          -    Covered              
+            bin <READ_OP,single_beat,OUT_OF_RANGE_ADDR> 
+                                                           63          1          -    Covered              
+            bin <READ_OP,long_burst,VALID_ADDR>           116          1          -    Covered              
+            bin <READ_OP,short_burst,VALID_ADDR>          142          1          -    Covered              
+            bin <READ_OP,med_burst,VALID_ADDR>            134          1          -    Covered              
+            bin <READ_OP,single_beat,VALID_ADDR>          117          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_writes                        0                     -    ZERO                 
+    Cross cross_bresp_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <WRITE_OP,SLVERR,CROSS_4KB_ADDR>          263          1          -    Covered              
+            bin <WRITE_OP,SLVERR,OUT_OF_RANGE_ADDR> 
+                                                          230          1          -    Covered              
+            bin <WRITE_OP,OKAY,VALID_ADDR>                492          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin invalid_with_okay                    0                     -    ZERO                 
+            ignore_bin valid_with_slverr                    0                     -    ZERO                 
+            ignore_bin ignore_reads                         0                     -    ZERO                 
+ Covergroup instance \/AXI_Coverage_pkg::AXI_Coverage::axi_cg  
+                                                      100.00%        100          -    Covered              
+    covered/total bins:                                    48         48          -                      
+    missing/total bins:                                     0         48          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint cp_operation                           100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin WRITE_OP                                      985          1          -    Covered              
+        bin READ_OP                                      1015          1          -    Covered              
+    Coverpoint cp_addr_type                           100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin VALID_ADDR                                   1001          1          -    Covered              
+        bin OUT_OF_RANGE_ADDR                             478          1          -    Covered              
+        bin CROSS_4KB_ADDR                                521          1          -    Covered              
+    Coverpoint cp_awlen                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_beat                                   221          1          -    Covered              
+        bin short_burst                                   504          1          -    Covered              
+        bin med_burst                                      16          1          -    Covered              
+        bin long_burst                                     25          1          -    Covered              
+    Coverpoint cp_arlen                               100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin single_beat                                   250          1          -    Covered              
+        bin short_burst                                   267          1          -    Covered              
+        bin med_burst                                     261          1          -    Covered              
+        bin long_burst                                    237          1          -    Covered              
+    Coverpoint cp_bresp                               100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin OKAY                                          492          1          -    Covered              
+        bin SLVERR                                        493          1          -    Covered              
+    Cross cross_op_addr                               100.00%        100          -    Covered              
+        covered/total bins:                                 6          6          -                      
+        missing/total bins:                                 0          6          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ_OP,CROSS_4KB_ADDR>                  258          1          -    Covered              
+            bin <WRITE_OP,CROSS_4KB_ADDR>                 263          1          -    Covered              
+            bin <READ_OP,OUT_OF_RANGE_ADDR>               248          1          -    Covered              
+            bin <WRITE_OP,OUT_OF_RANGE_ADDR>              230          1          -    Covered              
+            bin <READ_OP,VALID_ADDR>                      509          1          -    Covered              
+            bin <WRITE_OP,VALID_ADDR>                     492          1          -    Covered              
+    Cross cross_awlen_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <WRITE_OP,long_burst,CROSS_4KB_ADDR> 
+                                                           11          1          -    Covered              
+            bin <WRITE_OP,short_burst,CROSS_4KB_ADDR> 
+                                                          134          1          -    Covered              
+            bin <WRITE_OP,med_burst,CROSS_4KB_ADDR> 
+                                                            1          1          -    Covered              
+            bin <WRITE_OP,single_beat,CROSS_4KB_ADDR> 
+                                                           60          1          -    Covered              
+            bin <WRITE_OP,long_burst,OUT_OF_RANGE_ADDR> 
+                                                            5          1          -    Covered              
+            bin <WRITE_OP,short_burst,OUT_OF_RANGE_ADDR> 
+                                                          129          1          -    Covered              
+            bin <WRITE_OP,med_burst,OUT_OF_RANGE_ADDR> 
+                                                            3          1          -    Covered              
+            bin <WRITE_OP,single_beat,OUT_OF_RANGE_ADDR> 
+                                                           48          1          -    Covered              
+            bin <WRITE_OP,long_burst,VALID_ADDR>            9          1          -    Covered              
+            bin <WRITE_OP,short_burst,VALID_ADDR>         241          1          -    Covered              
+            bin <WRITE_OP,med_burst,VALID_ADDR>            12          1          -    Covered              
+            bin <WRITE_OP,single_beat,VALID_ADDR>         113          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_reads                         0                     -    ZERO                 
+    Cross cross_arlen_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                12         12          -                      
+        missing/total bins:                                 0         12          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <READ_OP,long_burst,CROSS_4KB_ADDR> 
+                                                           62          1          -    Covered              
+            bin <READ_OP,short_burst,CROSS_4KB_ADDR> 
+                                                           61          1          -    Covered              
+            bin <READ_OP,med_burst,CROSS_4KB_ADDR>         65          1          -    Covered              
+            bin <READ_OP,single_beat,CROSS_4KB_ADDR> 
+                                                           70          1          -    Covered              
+            bin <READ_OP,long_burst,OUT_OF_RANGE_ADDR> 
+                                                           59          1          -    Covered              
+            bin <READ_OP,short_burst,OUT_OF_RANGE_ADDR> 
+                                                           64          1          -    Covered              
+            bin <READ_OP,med_burst,OUT_OF_RANGE_ADDR> 
+                                                           62          1          -    Covered              
+            bin <READ_OP,single_beat,OUT_OF_RANGE_ADDR> 
+                                                           63          1          -    Covered              
+            bin <READ_OP,long_burst,VALID_ADDR>           116          1          -    Covered              
+            bin <READ_OP,short_burst,VALID_ADDR>          142          1          -    Covered              
+            bin <READ_OP,med_burst,VALID_ADDR>            134          1          -    Covered              
+            bin <READ_OP,single_beat,VALID_ADDR>          117          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin ignore_writes                        0                     -    ZERO                 
+    Cross cross_bresp_addr                            100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <WRITE_OP,SLVERR,CROSS_4KB_ADDR>          263          1          -    Covered              
+            bin <WRITE_OP,SLVERR,OUT_OF_RANGE_ADDR> 
+                                                          230          1          -    Covered              
+            bin <WRITE_OP,OKAY,VALID_ADDR>                492          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin invalid_with_okay                    0                     -    ZERO                 
+            ignore_bin valid_with_slverr                    0                     -    ZERO                 
+            ignore_bin ignore_reads                         0                     -    ZERO                 
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 100.00%
+
